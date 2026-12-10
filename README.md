@@ -4,16 +4,16 @@
 
 ### 项目说明
 
-本目录是两个 UAR 实验性移植草稿的组合尝试：143466 的 `IPV6_ADDRFORM` / `pinet6` 生命周期问题，以及 143204 的 TCP 角色切换 / OOO 队列问题。组合代码试图先运行阶段一，再把控制流交给阶段二。
+本目录是两个 UAR 的组合：143466 的 `IPV6_ADDRFORM` / `pinet6` 生命周期问题，以及 143204 的 TCP 角色切换 / OOO 队列问题。组合代码试图先运行阶段一，再把控制流交给阶段二。
 
 两个子程序各自包含独立的状态、线程与资源管理。
 
 ### 文件
 
-- `uar_composite_lpe.c`：组合入口草稿。
+- `uar_composite_lpe.c`：组合入口。
 - `stage466.inc`：从 143466 源码整理出的阶段一代码。
 - `stage204.inc`：从 143204 源码整理出的阶段二代码。
-- `ic_uar466_target.h`、`ic_uar204_target.h`：两阶段的目标参数，包含占位符。
+- `ic_uar466_target.h`、`ic_uar204_target.h`：两阶段的目标参数
 
 ### 编译环境
 
@@ -37,16 +37,16 @@ $ANDROID_NDK_HOME/toolchains/llvm/prebuilt/linux-x86_64/bin/aarch64-linux-androi
 
 ### Project status
 
-This directory is an experimental composition of two UAR port drafts: the `IPV6_ADDRFORM` / `pinet6` lifetime issue in 143466 and the TCP role-transition / OOO-queue issue in 143204. The combined entry point attempts to run stage one and then transfer control to stage two.
+This directory is an exploit of two UAR port: the `IPV6_ADDRFORM` / `pinet6` lifetime issue in 143466 and the TCP role-transition / OOO-queue issue in 143204. The combined entry point aims to run stage one and then transfer control to stage two.
 
 The component programs have independent state, threads, and resource management.
 
 ### Files
 
-- `uar_composite_lpe.c`: combined entry-point draft.
+- `uar_composite_lpe.c`: combined entry-point.
 - `stage466.inc`: stage-one code derived from the 143466 source.
 - `stage204.inc`: stage-two code derived from the 143204 source.
-- `ic_uar466_target.h`, `ic_uar204_target.h`: target parameters for both stages, including placeholders.
+- `ic_uar466_target.h`, `ic_uar204_target.h`: target parameters for both stages
 
 ### Build environment
 

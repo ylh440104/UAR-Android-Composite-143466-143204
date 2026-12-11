@@ -12,7 +12,7 @@
 #define CM_SELINUX_DOMAIN_LABEL         "u:r:kernel:s0"
 #define CM_UEVENT_HELPER                "/sys/kernel/uevent_helper"
 #define CM_UEVENT_TRIGGER               "/sys/class/net/lo/uevent"
-#define CM_ROOT_ONLY_PATH               "/etc/shadow"
+#define CM_ROOT_ONLY_PATH               "/data/system/users/0.xml"
 #define CM_ROOT_HELPER_PATH             "/tmp/.uar-combo-helper"
 #define CM_SHELL_PATH                   "/system/bin/sh"
 
